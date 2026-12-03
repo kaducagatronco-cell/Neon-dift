@@ -1,0 +1,36 @@
+NEON RIFT II - ASCENSAO | V2.1 Touch
+
+ANDROID (sem APK do jogo)
+1. Instale o Pydroid 3 no Android.
+2. No menu Pip do Pydroid, procure pygame e instale-o. Se necessario,
+   use o repositorio de pacotes do proprio Pydroid.
+3. Extraia o ZIP inteiro. Mantenha main.py e Jogar_Android.py juntos.
+4. Abra Jogar_Android.py no Pydroid e pressione Run (triangulo).
+5. Ative a rotacao automatica do Android e vire o aparelho na horizontal.
+   O jogo ajusta a imagem sem esticar; barras pretas podem aparecer.
+   Se o Pydroid nao girar, tente girar antes de abrir o jogo.
+
+CONTROLES
+- Arraste o polegar esquerdo na metade esquerda da arena: joystick.
+- Mira automatica ativada por padrao; a nave dispara contra inimigos.
+- Segure TIRO para disparar. Toque/arraste na metade direita livre para
+  mirar e atirar manualmente. O botao MIRA do menu alterna auto/manual.
+- DASH: impulso. PULSO: elimina projeteis inimigos e enfraquece inimigos.
+- II no topo: pausa. Toque nos menus, nas melhorias e no hangar.
+- A movimentacao e os botoes funcionam simultaneamente com eventos
+  multitouch do SDL/Pygame, quando suportados pelo ambiente Android.
+- O jogo pausa ao perder foco ou ir para segundo plano.
+
+WINDOWS
+Execute Jogar_Windows.bat como antes. Para experimentar o joystick
+com mouse no PC, execute: python Jogar_Android.py
+
+PROGRESSO
+Mantido no mesmo caminho da V2.0 por plataforma: pasta NeonRift2/save.json
+em LOCALAPPDATA (Windows) ou pasta home do Python (Android).
+Nao ha sincronizacao automatica entre aparelhos. Partidas em andamento
+nao sao retomadas. Nao desinstale o Pydroid sem guardar seu save.
+
+VALIDACAO
+Sintaxe Python e integridade do ZIP verificadas. Nao houve teste de
+execucao grafica nem teste em aparelho Android neste ambiente.

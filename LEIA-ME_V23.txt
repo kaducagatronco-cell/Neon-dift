@@ -1,0 +1,13 @@
+NEON RIFT II - V2.3 EXPEDICAO / LAN
+
+Mantem os modos da V2.2 e o mesmo arquivo de perfil (skins, creditos, recordes).
+Windows: extraia o ZIP e execute Jogar_Windows.bat.
+Android: extraia o ZIP, instale pygame no Pydroid 3 e execute Jogar_Android.py em paisagem. Sem APK.
+
+No menu, selecione EXPEDICAO / LAN. Explore sozinho ou selecione 2, 3 ou 4 jogadores e CRIAR SALA LAN. Os demais devem escolher ENTRAR EM SALA e digitar o IPv4 mostrado pelo anfitriao no teclado da tela. Quando todos entrarem, o anfitriao clica INICIAR EXPEDICAO. Todos precisam da mesma versao e da mesma rede Wi-Fi. O Windows pode solicitar permissao para Python no firewall: permita apenas em rede privada de confianca. Porta UDP 37623. Redes de visitantes podem bloquear a comunicacao entre dispositivos; nao abra a porta na internet. Sem servidor externo.
+
+Mapa de 4560 x 2170 unidades logicas (5x em cada eixo, 25x a area original de 912 x 434). A camera acompanha a nave; a resolucao de renderizacao continua independente, com as opcoes da V2.2. Alcance 10 balizas verdes em locais diferentes. O minimapa e a seta indicam o destino. Inimigos aparecem perto dos jogadores, zonas de perigo avisam antes de causar dano, e cada baliza melhora dano e velocidade da equipe. Colete reparos verdes. Para reviver um aliado, permaneça perto dele por 3 segundos. Se todos cairem, a expedicao termina. A pausa na LAN so abre o menu local; a partida continua. O anfitriao precisa permanecer conectado. O progresso e os creditos da expedicao sao salvos no final; sair antes encerra a sessao sem premiacao.
+
+Controles originais: WASD/setas, mouse/espaco, Shift, E; no Android joystick e botoes. Mira automatica por padrao.
+
+Validacao: sintaxe de todos os arquivos e testes automatizados da simulacao, 4 participantes UDP em localhost e desconexao. Nao testado em janela Pygame ou em aparelhos fisicos; latencia e FPS reais nao medidos. A LAN usa snapshots a 20 Hz, sem interpolacao do cliente nesta versao. Nao possui multiplayer pela internet.

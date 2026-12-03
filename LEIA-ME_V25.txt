@@ -1,0 +1,3 @@
+NEON RIFT II V2.5
+Atualizacao cumulativa da V2.4.
+Expedicao / LAN: salas publicas, privadas, busca automatica e entrada por codigo mantidas. Entrada direta por IPv4 restaurada como alternativa; para sala privada, preencha tambem seu codigo. O anfitriao exibe IP e codigo, se privado. Mesma rede Wi-Fi. Progresso e modos classicos preservados. APK ainda nao compilado.

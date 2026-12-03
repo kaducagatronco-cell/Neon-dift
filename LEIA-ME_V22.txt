@@ -1,0 +1,8 @@
+NEON RIFT II V2.2 HD
+
+Menu GRAFICOS: NATIVA (padrao), 1080p ou 720p (limites de altura, sem ampliar a renderizacao acima da tela).
+FPS: 30/60/90/120, limites e nao garantias de desempenho. EFEITOS LEVE reduz particulas e desativa brilho, padrao no celular.
+A imagem mantem a proporcao 16:9, com barras quando necessario. O contador FPS e exibido durante a partida.
+Android: abra Jogar_Android.py no Pydroid 3 com pygame instalado. Windows: Jogar_Windows.bat.
+O caminho do save e o mesmo da V2.1. Os modos, skins e controles continuam.
+Verificacao de sintaxe e ZIP; sem teste grafico ou benchmark em celular.

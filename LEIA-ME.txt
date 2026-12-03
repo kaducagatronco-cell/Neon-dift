@@ -1,0 +1,11 @@
+NEON RIFT II - ASCENSAO | Windows | Pygame
+Extraia a pasta inteira e execute Jogar_Windows.bat. Usa Python 3.12 ou Python disponivel; instala Pygame 2.6.1 se necessario. Depois roda offline.
+
+Campanha: 20 ondas, chefes nas ondas 5, 10, 15 e 20.
+Infinito: sobreviva ao maior numero de ondas.
+Chefoes: 8 rodadas com 4 tipos de chefe e reforcos.
+Hangar: 12 skins cosmeticas (4 formatos, 12 cores). Ganhe creditos ao limpar ondas e derrotar chefes; compre e equipe skins. Sem dinheiro real.
+WASD/setas: mover; mouse/espaco: disparar; Shift: dash; E: pulso (limpa projeteis inimigos e enfraquece inimigos); Esc: pausa/volta; F11: tela cheia; 1/2/3: melhorias.
+11 tipos de melhoria durante a partida. Sao 7 tipos comuns (chaser, gunner, tank, dart, splitter, sniper, orbiter) e 4 chefes. 8 sons sintetizados em tempo de execucao.
+Progresso em %LOCALAPPDATA%\NeonRift2\save.json. Se existir, o recorde e a preferencia de som do NeonRift original sao importados no primeiro inicio. O jogo antigo permanece intacto. Creditos, skins, vitorias e recordes sao salvos; partidas em andamento nao sao retomadas.
+Sintaxe verificada; execucao grafica nao testada neste ambiente.

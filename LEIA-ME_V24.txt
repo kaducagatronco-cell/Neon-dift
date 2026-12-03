@@ -1,0 +1,10 @@
+NEON RIFT II 2.4 - Salas LAN + projeto experimental para APK
+Windows: Jogar_Windows.bat. Pydroid: Jogar_Android.py.
+Em Expedicao/LAN, selecione 2, 3 ou 4 pessoas e crie sala publica ou privada.
+Publica: os colegas tocam Buscar salas publicas e escolhem a sala.
+Privada: informe o codigo de seis digitos aos amigos; eles tocam Entrar por codigo, Buscam e escolhem a sala encontrada.
+Todos precisam estar na mesma rede local, sem isolamento de clientes. Windows Firewall deve permitir UDP 37623 na rede privada.
+O jogo nao precisa de internet para jogar LAN. O anfitriao precisa manter o jogo aberto e ativo. Android pode suspender apps em segundo plano. Nao ha servidor permanente nem acesso pela internet. O codigo privado nao e criptografia.
+Atualizacoes: crie um repositorio GitHub, publique releases com tags v2.4.1 etc. Escreva usuario/repositorio em release_repo.txt e reinicie o jogo. O jogo consulta a ultima versao em segundo plano ao abrir; avisa se existir nova versao, nao instala sozinho. Nenhum repositorio configurado por padrao.
+APK experimental: envie o CONTEUDO desta pasta (incluindo .github/workflows/android.yml) a um repositorio, abra Actions > Android APK experimental > Run workflow. Se a compilacao concluir, baixe o artifact NeonRift-II-Android. O buildozer.spec usa python-for-android/SDL2/Pygame. A compilacao nao foi executada neste ambiente e pode exigir ajuste da receita Pygame. APK debug, nao assinado com chave permanente de release. Atualizacoes instalaveis exigem a mesma chave de assinatura. Nenhum APK pronto esta neste ZIP.
+Testes: python -m unittest test_rooms test_expedition -v. Testes de socket local nao comprovam broadcast em Wi-Fi real. Interface grafica e Android ainda nao testados.
